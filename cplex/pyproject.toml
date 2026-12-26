@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harbor-cplex"
+version = "0.1.0"
+description = "Continuous berth allocation baseline and replanning with IBM CPLEX"
+requires-python = ">=3.10"
+dependencies = ["harbor-common>=0.1.0", "docplex>=2.30", "cplex>=22.1.2"]
+
+[project.scripts]
+harbor-cplex = "berth_milp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["berth_milp*"]

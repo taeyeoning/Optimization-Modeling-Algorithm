@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harbor-replan"
+version = "0.1.0"
+description = "Event-driven berth replanning with Dueling Double DQN and episode-budget training"
+requires-python = ">=3.10"
+dependencies = ["harbor-common>=0.1.0", "numpy>=1.24", "torch>=2.0", "matplotlib>=3.6", "tqdm>=4.64"]
+
+[project.scripts]
+harbor-replan = "event_replan.cli:main"
+harbor-paper-baseline = "paper_baseline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["harbor_replan*", "paper_baseline*", "event_replan*"]
+
+[tool.setuptools.package-data]
+paper_baseline = ["*.json", "*.md"]
+event_replan = ["*.md"]

@@ -1,0 +1,6 @@
+# External dependencies for running d3qn_v2/run.py from the repository checkout.
+# The shared harbor-common code is loaded from the sibling common/ directory.
+numpy>=1.24
+torch>=2.0
+matplotlib>=3.6
+tqdm>=4.64
